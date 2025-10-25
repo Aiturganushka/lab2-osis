@@ -1,0 +1,9 @@
+*.o
+*.a
+*.so
+swap_program
+revert_program
+revert_static
+revert_dynamic
+test_revert
+
